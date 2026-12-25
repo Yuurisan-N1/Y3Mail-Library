@@ -1,0 +1,9 @@
+{
+  "name": "y3mail",
+  "version": "0.1.0",
+  "description": "Client for the y3yuyuyo.my.id temp mail API",
+  "main": "index.js",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/test.js" }
+}
